@@ -1,0 +1,251 @@
+name,position,age,nationality,club,market_value
+Lamine Yamal,Winger,18,Spain,FC Barcelona,200.00
+Jude Bellingham,Midfield,22,England,Real Madrid,180.00
+Erling Haaland,Forward,25,Norway,Manchester City,180.00
+Kylian Mbappé,Forward,26,France,Real Madrid,180.00
+Vinicius Junior,Winger,25,Brazil,Real Madrid,170.00
+Bukayo Saka,Winger,23,England,Arsenal FC,150.00
+Pedri,Midfield,22,Spain,FC Barcelona,140.00
+Florian Wirtz,Midfield,22,Germany,Liverpool FC,140.00
+Jamal Musiala,Midfield,22,Germany,Bayern Munich,140.00
+Federico Valverde,Midfield,27,Uruguay,Real Madrid,130.00
+Cole Palmer,Midfield,23,England,Chelsea FC,120.00
+Declan Rice,Midfield,26,England,Arsenal FC,120.00
+Alexander Isak,Forward,25,Sweden,Newcastle United,120.00
+Rodri,Midfield,29,Spain,Manchester City,110.00
+Julián Alvarez,Forward,15,Argentina,Atlético de Madrid,100.00
+Michael Olise,Winger,16,France,Bayern Munich,100.00
+Alexis Mac Allister,Midfield,17,Argentina,Liverpool FC,100.00
+Phil Foden,Winger,18,England,Manchester City,100.00
+Lautaro Martínez,Forward,19,Argentina,Inter Milan,95.00
+Désiré Doué,Winger,20,France,Paris Saint-Germain,90.00
+Moisés Caicedo,Midfield,21,Ecuador,Chelsea FC,90.00
+Khvicha Kvaratskhelia,Winger,22,Georgia,Paris Saint-Germain,90.00
+Rodrygo,Winger,23,Brazil,Real Madrid,90.00
+Raphinha,Winger,24,Brazil,FC Barcelona,90.00
+Ousmane Dembélé,Winger,25,France,Paris Saint-Germain,90.00
+Martin Ødegaard,Midfield,26,Norway,Arsenal FC,85.00
+Pau Cubarsí,Back,27,Spain,FC Barcelona,80.00
+João Neves,Midfield,28,Portugal,Paris Saint-Germain,80.00
+Bruno Guimarães,Midfield,29,Brazil,Newcastle United,80.00
+William Saliba,Back,30,France,Arsenal FC,80.00
+Vitinha,Midfield,31,Portugal,Paris Saint-Germain,80.00
+Dominik Szoboszlai,Midfield,32,Hungary,Liverpool FC,80.00
+Achraf Hakimi,Back,33,Morocco,Paris Saint-Germain,80.00
+Alessandro Bastoni,Back,34,Italy,Inter Milan,80.00
+Hugo Ekitiké,Forward,35,France,Liverpool FC,75.00
+Enzo Fernández,Midfield,36,Argentina,Chelsea FC,75.00
+Ryan Gravenberch,Midfield,37,Netherlands,Liverpool FC,75.00
+Josko Gvardiol,Back,38,Croatia,Manchester City,75.00
+Omar Marmoush,Forward,39,Egypt,Manchester City,75.00
+Gabriel Magalhães,Back,40,Brazil,Arsenal FC,75.00
+Aurélien Tchouaméni,Midfield,41,France,Real Madrid,75.00
+Viktor Gyökeres,Forward,42,Sweden,Arsenal FC,75.00
+Marcus Thuram,Forward,43,France,Inter Milan,75.00
+Trent Alexander-Arnold,Back,44,England,Real Madrid,75.00
+Nicolò Barella,Midfield,45,Italy,Inter Milan,75.00
+Harry Kane,Forward,32,England,Bayern Munich,75.00
+Nico Williams,Winger,23,Spain,Athletic Bilbao,70.00
+Bradley Barcola,Winger,22,France,Paris Saint-Germain,70.00
+Benjamin Sesko,Forward,22,Slovenia,RB Leipzig,70.00
+Nuno Mendes,Back,23,Portugal,Paris Saint-Germain,70.00
+Xavi Simons,Midfield,22,Netherlands,RB Leipzig,70.00
+Luis Díaz,Winger,28,Colombia,Bayern Munich,70.00
+Cody Gakpo,Winger,26,Netherlands,Liverpool FC,70.00
+Victor Osimhen,Forward,26,Nigeria,SSC Napoli,70.00
+Rafael Leão,Winger,26,Portugal,AC Milan,70.00
+Willian Pacho,Back,23,Ecuador,Paris Saint-Germain,65.00
+Anthony Gordon,Winger,24,England,Newcastle United,65.00
+Jules Koundé,Back,26,France,FC Barcelona,65.00
+Kai Havertz,Forward,26,Germany,Arsenal FC,65.00
+Rúben Dias,Back,28,Portugal,Manchester City,65.00
+Estêvão,Winger,18,Brazil,Chelsea FC,60.00
+Dean Huijsen,Back,20,Spain,Real Madrid,60.00
+Gavi,Midfield,20,Spain,FC Barcelona,60.00
+Eduardo Camavinga,Midfield,22,France,Real Madrid,60.00
+Alejandro Balde,Back,21,Spain,FC Barcelona,60.00
+Oihan Sancet,Midfield,25,Spain,Athletic Bilbao,60.00
+Matheus Cunha,Unknown,26,Brazil,Manchester United,60.00
+Tijjani Reijnders,Midfield,27,Netherlands,Manchester City,60.00
+Martín Zubimendi,Midfield,26,Spain,Arsenal FC,60.00
+Ademola Lookman,Unknown,27,Nigeria,Atalanta BC,60.00
+Sandro Tonali,Midfield,25,Italy,Newcastle United,60.00
+Ibrahima Konaté,Back,26,France,Liverpool FC,60.00
+Dani Olmo,Midfield,27,Spain,FC Barcelona,60.00
+Murillo,Back,23,Brazil,Nottingham Forest,55.00
+Leny Yoro,Back,19,France,Manchester United,55.00
+Ethan Nwaneri,Winger,18,England,Arsenal FC,55.00
+Warren Zaïre-Emery,Midfield,19,France,Paris Saint-Germain,55.00
+Aleksandar Pavlovic,Midfield,21,Germany,Bayern Munich,55.00
+Pablo Barrios,Midfield,22,Spain,Atlético de Madrid,55.00
+Gabriel Martinelli,Winger,24,Brazil,Arsenal FC,55.00
+Levi Colwill,Back,22,England,Chelsea FC,55.00
+Álex Baena,Winger,24,Spain,Atlético de Madrid,55.00
+Morgan Rogers,Midfield,23,England,Aston Villa,55.00
+Eberechi Eze,Midfield,27,England,Crystal Palace,55.00
+Jurrien Timber,Back,24,Netherlands,Arsenal FC,55.00
+Bryan Mbeumo,Winger,25,Cameroon,Manchester United,55.00
+Samu Aghehowa,Forward,21,Spain,FC Porto,50.00
+Kenan Yıldız,Winger,20,Türkiye,Juventus FC,50.00
+Kobbie Mainoo,Midfield,20,England,Manchester United,50.00
+Nicolas Jackson,Forward,24,Senegal,Chelsea FC,50.00
+Savinho,Winger,21,Brazil,Manchester City,50.00
+Jamie Gittens,Winger,20,England,Chelsea FC,50.00
+Jarrad Branthwaite,Back,23,England,Everton FC,50.00
+Piero Hincapié,Back,23,Ecuador,Bayer 04 Leverkusen,50.00
+Fermín López,Midfield,22,Spain,FC Barcelona,50.00
+João Pedro,Forward,23,Brazil,Chelsea FC,50.00
+Éderson,Midfield,26,Brazil,Atalanta BC,50.00
+Micky van de Ven,Back,24,Netherlands,Tottenham Hotspur,50.00
+Bremer,Back,28,Brazil,Juventus FC,50.00
+Pedro Neto,Winger,25,Portugal,Chelsea FC,50.00
+Jérémy Doku,Winger,23,Belgium,Manchester City,50.00
+Amadou Onana,Midfield,23,Belgium,Aston Villa,50.00
+Jeremie Frimpong,Back,24,Netherlands,Liverpool FC,50.00
+Morten Hjulmand,Midfield,26,Denmark,Sporting CP,50.00
+Dejan Kulusevski,Midfield,25,Sweden,Tottenham Hotspur,50.00
+Morgan Gibbs-White,Midfield,25,England,Nottingham Forest,50.00
+Alphonso Davies,Back,24,Canada,Bayern Munich,50.00
+Alessandro Buongiorno,Back,26,Italy,SSC Napoli,50.00
+Loïs Openda,Forward,25,Belgium,RB Leipzig,50.00
+Moise Kean,Forward,25,Italy,ACF Fiorentina,50.00
+Cristian Romero,Back,27,Argentina,Tottenham Hotspur,50.00
+Dayot Upamecano,Back,26,France,Bayern Munich,50.00
+Scott McTominay,Midfield,28,Scotland,SSC Napoli,50.00
+Christian Pulisic,Winger,26,United States,AC Milan,50.00
+Marcus Rashford,Winger,27,England,FC Barcelona,50.00
+Bruno Fernandes,Midfield,30,Portugal,Manchester United,50.00
+Federico Dimarco,Back,27,Italy,Inter Milan,50.00
+Mohamed Salah,Winger,33,Egypt,Liverpool FC,50.00
+Geovany Quenda,Winger,18,Portugal,Sporting CP,45.00
+Ousmane Diomande,Back,21,Cote d'Ivoire,Sporting CP,45.00
+Myles Lewis-Skelly,Back,18,England,Arsenal FC,45.00
+Arda Güler,Midfield,20,Türkiye,Real Madrid,45.00
+Alejandro Garnacho,Winger,21,Argentina,Manchester United,45.00
+Maghnes Akliouche,Winger,23,France,AS Monaco,45.00
+Adam Wharton,Midfield,21,England,Crystal Palace,45.00
+Milos Kerkez,Back,21,Hungary,Liverpool FC,45.00
+Rayan Cherki,Winger,21,France,Manchester City,45.00
+Mateo Retegui,Forward,26,Italy,Al-Qadsiah FC,45.00
+Gonçalo Inácio,Back,23,Portugal,Sporting CP,45.00
+Darwin Núñez,Forward,26,Uruguay,Liverpool FC,45.00
+Mohammed Kudus,Winger,24,Ghana,Tottenham Hotspur,45.00
+Amad Diallo,Winger,23,Cote d'Ivoire,Manchester United,45.00
+Jonathan David,Forward,25,Canada,Juventus FC,45.00
+Karim Adeyemi,Winger,23,Germany,Borussia Dortmund,45.00
+Manuel Ugarte,Midfield,24,Uruguay,Manchester United,45.00
+Angelo Stiller,Midfield,24,Germany,VfB Stuttgart,45.00
+Curtis Jones,Midfield,24,England,Liverpool FC,45.00
+Marc Guéhi,Back,25,England,Crystal Palace,45.00
+Ben White,Back,27,England,Arsenal FC,45.00
+Frenkie de Jong,Midfield,28,Netherlands,FC Barcelona,45.00
+Serhou Guirassy,Forward,29,Guinea,Borussia Dortmund,45.00
+Joshua Kimmich,Midfield,30,Germany,Bayern Munich,45.00
+Ilya Zabarnyi,Back,22,Ukraine,AFC Bournemouth,42.00
+Anthony Elanga,Winger,23,Sweden,Newcastle United,42.00
+Sven Botman,Back,25,Netherlands,Newcastle United,42.00
+James Maddison,Midfield,28,England,Tottenham Hotspur,42.00
+Carlos Baleba,Midfield,21,Cameroon,Brighton & Hove Albion,40.00
+Rodrigo Mora,Midfield,18,Portugal,FC Porto,40.00
+Raúl Asencio,Back,22,Spain,Real Madrid,40.00
+Hugo Larsson,Midfield,21,Sweden,Eintracht Frankfurt,40.00
+João Gomes,Midfield,24,Brazil,Wolverhampton Wanderers,40.00
+Rico Lewis,Back,20,England,Manchester City,40.00
+Victor Boniface,Forward,24,Nigeria,Bayer 04 Leverkusen,40.00
+Roméo Lavia,Midfield,21,Belgium,Chelsea FC,40.00
+Manu Koné,Midfield,24,France,AS Roma,40.00
+Castello Lukeba,Back,22,France,RB Leipzig,40.00
+Liam Delap,Forward,22,England,Chelsea FC,40.00
+Antoine Semenyo,Winger,25,Ghana,AFC Bournemouth,40.00
+Destiny Udogie,Back,22,Italy,Tottenham Hotspur,40.00
+Gonçalo Ramos,Forward,24,Portugal,Paris Saint-Germain,40.00
+Mason Greenwood,Winger,23,England,Olympique Marseille,40.00
+Dani Vivian,Back,26,Spain,Athletic Bilbao,40.00
+Kaoru Mitoma,Winger,28,Japan,Brighton & Hove Albion,40.00
+Noni Madueke,Winger,23,England,Arsenal FC,40.00
+Tino Livramento,Back,22,England,Newcastle United,40.00
+Min-jae Kim,Back,28,"Korea, South",Bayern Munich,40.00
+Conor Gallagher,Midfield,25,England,Atlético de Madrid,40.00
+Lisandro Martínez,Back,27,Argentina,Manchester United,40.00
+Brennan Johnson,Winger,24,Wales,Tottenham Hotspur,40.00
+Nico González,Midfield,23,Spain,Manchester City,40.00
+Khéphren Thuram,Midfield,24,France,Juventus FC,40.00
+Exequiel Palacios,Midfield,26,Argentina,Bayer 04 Leverkusen,40.00
+Ferran Torres,Forward,25,Spain,FC Barcelona,40.00
+Boubacar Kamara,Midfield,25,France,Aston Villa,40.00
+Nico Schlotterbeck,Back,25,Germany,Borussia Dortmund,40.00
+Diogo Costa,Goalkeeper,25,Portugal,FC Porto,40.00
+Robin Le Normand,Back,28,Spain,Atlético de Madrid,40.00
+Fabián Ruiz,Midfield,29,Spain,Paris Saint-Germain,40.00
+Ollie Watkins,Forward,29,England,Aston Villa,40.00
+Gianluigi Donnarumma,Goalkeeper,26,Italy,Paris Saint-Germain,40.00
+Jarrod Bowen,Winger,28,England,West Ham United,40.00
+Brahim Díaz,Winger,25,Morocco,Real Madrid,40.00
+David Raya,Goalkeeper,29,Spain,Arsenal FC,40.00
+Dominic Solanke,Forward,27,England,Tottenham Hotspur,40.00
+Gregor Kobel,Goalkeeper,27,Switzerland,Borussia Dortmund,40.00
+Archie Gray,Midfield,19,England,Tottenham Hotspur,38.00
+Lucas Bergvall,Midfield,19,Sweden,Tottenham Hotspur,38.00
+Pedro Porro,Back,25,Spain,Tottenham Hotspur,38.00
+Matthijs de Ligt,Back,25,Netherlands,Manchester United,38.00
+Youri Tielemans,Midfield,28,Belgium,Aston Villa,38.00
+Bernardo Silva,Midfield,30,Portugal,Manchester City,38.00
+Endrick,Forward,19,Brazil,Real Madrid,35.00
+Nico Paz,Midfield,20,Argentina,Como 1907,35.00
+Jorrel Hato,Back,19,Netherlands,Ajax Amsterdam,35.00
+Santiago Castro,Forward,20,Argentina,Bologna FC 1909,35.00
+Álvaro Carreras,Back,22,Spain,Real Madrid,35.00
+Mathys Tel,Forward,20,France,Tottenham Hotspur,35.00
+Abdukodir Khusanov,Back,21,Uzbekistan,Manchester City,35.00
+Andrey Santos,Midfield,21,Brazil,Chelsea FC,35.00
+Giuliano Simeone,Winger,22,Argentina,Atlético de Madrid,35.00
+Evanilson,Forward,25,Brazil,AFC Bournemouth,35.00
+Igor Paixão,Winger,25,Brazil,Feyenoord Rotterdam,35.00
+Jhon Durán,Forward,21,Colombia,Fenerbahce,35.00
+Malo Gusto,Back,22,France,Chelsea FC,35.00
+Rasmus Højlund,Forward,22,Denmark,Manchester United,35.00
+Antony,Winger,25,Brazil,Manchester United,35.00
+Matheus Nunes,Midfield,26,Portugal,Manchester City,35.00
+Rayan Aït-Nouri,Back,24,Algeria,Manchester City,35.00
+Giorgio Scalvini,Back,21,Italy,Atalanta BC,35.00
+Enzo Millot,Midfield,23,France,VfB Stuttgart,35.00
+Edmond Tapsoba,Back,26,Burkina Faso,Bayer 04 Leverkusen,35.00
+Riccardo Calafiori,Back,23,Italy,Arsenal FC,35.00
+Ronald Araujo,Back,26,Uruguay,FC Barcelona,35.00
+Andrea Cambiaso,Back,25,Italy,Juventus FC,35.00
+Yann Bisseck,Back,24,Germany,Inter Milan,35.00
+Charles De Ketelaere,Midfield,24,Belgium,Atalanta BC,35.00
+Nikola Milenković,Back,27,Serbia,Nottingham Forest,35.00
+Ezri Konsa,Back,27,England,Aston Villa,35.00
+Francisco Trincão,Winger,25,Portugal,Sporting CP,35.00
+Harvey Barnes,Winger,27,England,Newcastle United,35.00
+Davide Frattesi,Midfield,25,Italy,Inter Milan,35.00
+Dan Ndoye,Winger,24,Switzerland,Bologna FC 1909,35.00
+Teun Koopmeiners,Midfield,27,Netherlands,Juventus FC,35.00
+Dušan Vlahović,Forward,25,Serbia,Juventus FC,35.00
+Antonee Robinson,Back,27,United States,Fulham FC,35.00
+Christopher Nkunku,Forward,27,France,Chelsea FC,35.00
+Theo Hernández,Back,27,France,Al-Hilal SFC,35.00
+Mikel Merino,Midfield,29,Spain,Arsenal FC,35.00
+Jonathan Burkardt,Forward,25,Germany,Eintracht Frankfurt,35.00
+Joelinton,Midfield,28,Brazil,Newcastle United,35.00
+Justin Kluivert,Midfield,26,Netherlands,AFC Bournemouth,35.00
+Vangelis Pavlidis,Forward,26,Greece,SL Benfica,35.00
+Denzel Dumfries,Back,29,Netherlands,Inter Milan,35.00
+Marc Cucurella,Back,27,Spain,Chelsea FC,35.00
+Marquinhos,Back,31,Brazil,Paris Saint-Germain,35.00
+Alan Varela,Midfield,24,Argentina,FC Porto,32.00
+Mohamed Amoura,Forward,25,Algeria,VfL Wolfsburg,32.00
+Lewis Hall,Back,20,England,Newcastle United,32.00
+António Silva,Back,21,Portugal,SL Benfica,32.00
+Georgiy Sudakov,Midfield,22,Ukraine,Shakhtar Donetsk,32.00
+Ardon Jashari,Midfield,23,Switzerland,Club Brugge KV,32.00
+Jan Paul van Hecke,Back,25,Netherlands,Brighton & Hove Albion,32.00
+Pape Matar Sarr,Midfield,22,Senegal,Tottenham Hotspur,32.00
+Elliot Anderson,Midfield,22,England,Nottingham Forest,32.00
+Georginio Rutter,Forward,23,France,Brighton & Hove Albion,32.00
+Tomás Araújo,Back,23,Portugal,SL Benfica,32.00
+Jacob Ramsey,Midfield,24,England,Aston Villa,32.00
+Josip Stanisic,Back,25,Croatia,Bayern Munich,32.00
+Malik Tillman,Midfield,23,United States,Bayer 04 Leverkusen,32.00
+Mattéo Guendouzi,Midfield,26,France,SS Lazio,32.00

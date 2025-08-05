@@ -1,0 +1,250 @@
+[
+    {
+        "id": 3641,
+        "name": "Thibaut Courtois",
+        "position": "Goalkeeper",
+        "nationality": "Belgium",
+        "age": 33,
+        "club": "Real Madrid CF"
+    },
+    {
+        "id": 28995,
+        "name": "Andriy Lunin",
+        "position": "Goalkeeper",
+        "nationality": "Ukraine",
+        "age": 26,
+        "club": "Real Madrid CF"
+    },
+    {
+        "id": 188407,
+        "name": "Sergio Mestre",
+        "position": "Goalkeeper",
+        "nationality": "Spain",
+        "age": 20,
+        "club": "Real Madrid CF"
+    },
+    {
+        "id": 213266,
+        "name": "Fran García",
+        "position": "Defence",
+        "nationality": "Spain",
+        "age": 25,
+        "club": "Real Madrid CF"
+    },
+    {
+        "id": 275112,
+        "name": "Mario Rivas",
+        "position": "Defence",
+        "nationality": "Spain",
+        "age": 18,
+        "club": "Real Madrid CF"
+    },
+    {
+        "id": 279092,
+        "name": "Jesús Fortea",
+        "position": "Defence",
+        "nationality": "Spain",
+        "age": 18,
+        "club": "Real Madrid CF"
+    },
+    {
+        "id": 270273,
+        "name": "Chema Andrés",
+        "position": "Midfield",
+        "nationality": "Spain",
+        "age": 20,
+        "club": "Real Madrid CF"
+    },
+    {
+        "id": 102343,
+        "name": "Eduardo Camavinga",
+        "position": "Central Midfield",
+        "nationality": "France",
+        "age": 22,
+        "club": "Real Madrid CF"
+    },
+    {
+        "id": 8514,
+        "name": "Aurélien Tchouameni",
+        "position": "Defensive Midfield",
+        "nationality": "France",
+        "age": 25,
+        "club": "Real Madrid CF"
+    },
+    {
+        "id": 8458,
+        "name": "Ferland Mendy",
+        "position": "Left-Back",
+        "nationality": "France",
+        "age": 30,
+        "club": "Real Madrid CF"
+    },
+    {
+        "id": 7887,
+        "name": "Brahim Diaz",
+        "position": "Right Winger",
+        "nationality": "Spain",
+        "age": 25,
+        "club": "Real Madrid CF"
+    },
+    {
+        "id": 7867,
+        "name": "Trent Alexander-Arnold",
+        "position": "Right-Back",
+        "nationality": "England",
+        "age": 26,
+        "club": "Real Madrid CF"
+    },
+    {
+        "id": 3374,
+        "name": "Kylian Mbappé",
+        "position": "Centre-Forward",
+        "nationality": "France",
+        "age": 26,
+        "club": "Real Madrid CF"
+    },
+    {
+        "id": 3194,
+        "name": "Dani Carvajal",
+        "position": "Right-Back",
+        "nationality": "Spain",
+        "age": 33,
+        "club": "Real Madrid CF"
+    },
+    {
+        "id": 3177,
+        "name": "Antonio Rüdiger",
+        "position": "Centre-Back",
+        "nationality": "Germany",
+        "age": 32,
+        "club": "Real Madrid CF"
+    },
+    {
+        "id": 1556,
+        "name": "Vinicius Junior",
+        "position": "Left Winger",
+        "nationality": "Brazil",
+        "age": 25,
+        "club": "Real Madrid CF"
+    },
+    {
+        "id": 1337,
+        "name": "Éder Militão",
+        "position": "Centre-Back",
+        "nationality": "Brazil",
+        "age": 27,
+        "club": "Real Madrid CF"
+    },
+    {
+        "id": 1324,
+        "name": "Rodrygo",
+        "position": "Right Winger",
+        "nationality": "Brazil",
+        "age": 24,
+        "club": "Real Madrid CF"
+    },
+    {
+        "id": 349,
+        "name": "David Alaba",
+        "position": "Centre-Back",
+        "nationality": "Austria",
+        "age": 33,
+        "club": "Real Madrid CF"
+    },
+    {
+        "id": 96,
+        "name": "Federico Valverde",
+        "position": "Central Midfield",
+        "nationality": "Uruguay",
+        "age": 27,
+        "club": "Real Madrid CF"
+    },
+    {
+        "id": 68,
+        "name": "Dani Ceballos",
+        "position": "Central Midfield",
+        "nationality": "Spain",
+        "age": 28,
+        "club": "Real Madrid CF"
+    },
+    {
+        "id": 272712,
+        "name": "Raúl",
+        "position": "Centre-Back",
+        "nationality": "Spain",
+        "age": 22,
+        "club": "Real Madrid CF"
+    },
+    {
+        "id": 247056,
+        "name": "Jacobo Ramón",
+        "position": "Centre-Back",
+        "nationality": "Spain",
+        "age": 20,
+        "club": "Real Madrid CF"
+    },
+    {
+        "id": 217658,
+        "name": "Gonzalo García",
+        "position": "Right Winger",
+        "nationality": "Spain",
+        "age": 21,
+        "club": "Real Madrid CF"
+    },
+    {
+        "id": 191727,
+        "name": "Dean Huijsen",
+        "position": "Centre-Back",
+        "nationality": "Spain",
+        "age": 20,
+        "club": "Real Madrid CF"
+    },
+    {
+        "id": 191064,
+        "name": "Mario Martin",
+        "position": "Defensive Midfield",
+        "nationality": "Spain",
+        "age": 21,
+        "club": "Real Madrid CF"
+    },
+    {
+        "id": 188487,
+        "name": "Endrick",
+        "position": "Centre-Forward",
+        "nationality": "Brazil",
+        "age": 19,
+        "club": "Real Madrid CF"
+    },
+    {
+        "id": 182020,
+        "name": "Alvaro Fernandez",
+        "position": "Left-Back",
+        "nationality": "Spain",
+        "age": 22,
+        "club": "Real Madrid CF"
+    },
+    {
+        "id": 169162,
+        "name": "Arda Guler",
+        "position": "Right Winger",
+        "nationality": "Turkey",
+        "age": 20,
+        "club": "Real Madrid CF"
+    },
+    {
+        "id": 125010,
+        "name": "Jude Bellingham",
+        "position": "Attacking Midfield",
+        "nationality": "England",
+        "age": 22,
+        "club": "Real Madrid CF"
+    },
+    {
+        "id": 123350,
+        "name": "Reinier",
+        "position": "Attacking Midfield",
+        "nationality": "Brazil",
+        "age": 23,
+        "club": "Real Madrid CF"
+    }
+]

@@ -1,0 +1,251 @@
+name,position,age,nationality,club,market_value,goals,assists,minutes_played,matches_played,yellow_cards,red_cards,goals_per_90,assists_per_90,height_cm,weight_kg,foot,contract_years_remaining,league_level,international_caps,champions_league,previous_market_value,market_value_change
+Lamine Yamal,Winger,18,Spain,FC Barcelona,200.0,14,8,2808,32,10,2,0.45,0.26,194,70,Right,4.8,1,49,1,148.51,51.49
+Jude Bellingham,Midfield,22,England,Real Madrid,180.0,14,17,3497,33,7,2,0.36,0.44,198,91,Right,2.4,1,42,1,153.47,26.53
+Erling Haaland,Forward,25,Norway,Manchester City,180.0,25,10,2743,31,6,2,0.82,0.33,176,61,Left,1.9,1,18,1,165.08,14.92
+Kylian Mbappé,Forward,26,France,Real Madrid,180.0,21,5,2592,25,8,1,0.73,0.17,183,73,Right,2.8,1,68,1,177.03,2.97
+Vinicius Junior,Winger,25,Brazil,Real Madrid,170.0,14,12,2570,27,6,0,0.49,0.42,181,79,Right,2.5,1,50,1,123.66,46.34
+Bukayo Saka,Winger,23,England,Arsenal FC,150.0,12,8,2508,37,2,2,0.43,0.29,174,81,Left,1.0,1,10,1,117.6,32.4
+Pedri,Midfield,22,Spain,FC Barcelona,140.0,9,10,1593,41,2,1,0.51,0.56,176,70,Right,3.4,1,11,1,121.25,18.75
+Florian Wirtz,Midfield,22,Germany,Liverpool FC,140.0,4,8,3273,25,7,0,0.11,0.22,180,86,Right,1.5,1,73,1,179.61,-39.61
+Jamal Musiala,Midfield,22,Germany,Bayern Munich,140.0,6,4,2457,30,4,0,0.22,0.15,188,62,Right,3.3,1,7,1,125.83,14.17
+Federico Valverde,Midfield,27,Uruguay,Real Madrid,130.0,9,14,2511,30,3,0,0.32,0.5,183,76,Right,3.4,1,23,1,128.6,1.4
+Cole Palmer,Midfield,23,England,Chelsea FC,120.0,7,4,1952,36,7,0,0.32,0.18,172,87,Right,1.2,1,91,1,98.12,21.88
+Declan Rice,Midfield,26,England,Arsenal FC,120.0,13,7,2727,37,5,2,0.43,0.23,195,88,Right,0.8,1,40,1,127.98,-7.98
+Alexander Isak,Forward,25,Sweden,Newcastle United,120.0,15,8,2411,37,1,2,0.56,0.3,185,80,Right,4.0,1,35,1,104.21,15.79
+Rodri,Midfield,29,Spain,Manchester City,110.0,14,14,1717,39,3,1,0.73,0.73,181,75,Right,2.6,1,84,1,90.66,19.34
+Julián Alvarez,Forward,15,Argentina,Atlético de Madrid,100.0,31,5,1973,40,11,1,1.41,0.23,187,79,Both,0.8,1,71,1,100.99,-0.99
+Michael Olise,Winger,16,France,Bayern Munich,100.0,19,11,1931,35,10,1,0.89,0.51,180,65,Right,5.0,1,54,1,70.33,29.67
+Alexis Mac Allister,Midfield,17,Argentina,Liverpool FC,100.0,5,11,1840,29,3,0,0.24,0.54,170,78,Both,0.8,1,8,1,70.46,29.54
+Phil Foden,Winger,18,England,Manchester City,100.0,10,9,2050,28,5,0,0.44,0.4,172,64,Right,3.6,1,46,1,83.14,16.86
+Lautaro Martínez,Forward,19,Argentina,Inter Milan,95.0,33,9,3135,27,5,2,0.95,0.26,189,62,Left,4.9,1,14,1,68.59,26.41
+Désiré Doué,Winger,20,France,Paris Saint-Germain,90.0,12,13,2812,43,0,0,0.38,0.42,182,60,Left,1.6,1,47,1,68.83,21.17
+Moisés Caicedo,Midfield,21,Ecuador,Chelsea FC,90.0,8,4,2777,44,7,0,0.26,0.13,189,74,Right,1.1,1,81,1,81.3,8.7
+Khvicha Kvaratskhelia,Winger,22,Georgia,Paris Saint-Germain,90.0,11,13,3257,42,5,0,0.3,0.36,176,93,Left,1.0,1,41,1,106.34,-16.34
+Rodrygo,Winger,23,Brazil,Real Madrid,90.0,19,6,1856,39,2,1,0.92,0.29,179,94,Left,1.9,1,59,1,93.89,-3.89
+Raphinha,Winger,24,Brazil,FC Barcelona,90.0,17,13,1522,33,8,1,1.01,0.77,190,84,Right,1.0,1,83,1,90.68,-0.68
+Ousmane Dembélé,Winger,25,France,Paris Saint-Germain,90.0,17,9,3285,41,1,2,0.47,0.25,190,83,Right,3.6,1,69,1,78.85,11.15
+Martin Ødegaard,Midfield,26,Norway,Arsenal FC,85.0,3,6,2021,38,10,0,0.13,0.27,196,71,Right,0.8,1,11,1,107.02,-22.02
+Pau Cubarsí,Back,27,Spain,FC Barcelona,80.0,3,6,3281,39,7,0,0.08,0.16,174,77,Left,2.8,1,1,1,75.06,4.94
+João Neves,Midfield,28,Portugal,Paris Saint-Germain,80.0,13,9,3360,25,9,2,0.35,0.24,180,74,Left,5.0,1,6,1,60.18,19.82
+Bruno Guimarães,Midfield,29,Brazil,Newcastle United,80.0,13,15,2623,27,2,0,0.45,0.51,171,75,Left,4.2,1,79,1,85.62,-5.62
+William Saliba,Back,30,France,Arsenal FC,80.0,2,5,2301,40,11,0,0.08,0.2,181,86,Right,3.3,1,2,1,61.46,18.54
+Vitinha,Midfield,31,Portugal,Paris Saint-Germain,80.0,2,6,2703,35,4,1,0.07,0.2,187,67,Left,1.9,1,2,1,72.57,7.43
+Dominik Szoboszlai,Midfield,32,Hungary,Liverpool FC,80.0,3,10,2746,36,5,2,0.1,0.33,190,84,Right,3.3,1,26,1,80.36,-0.36
+Achraf Hakimi,Back,33,Morocco,Paris Saint-Germain,80.0,3,1,3429,34,9,2,0.08,0.03,185,76,Right,2.9,1,39,1,97.96,-17.96
+Alessandro Bastoni,Back,34,Italy,Inter Milan,80.0,5,5,2261,40,5,2,0.2,0.2,186,88,Right,2.4,2,32,1,79.69,0.31
+Hugo Ekitiké,Forward,35,France,Liverpool FC,75.0,24,6,3182,32,3,2,0.68,0.17,171,67,Right,1.1,1,91,1,84.1,-9.1
+Enzo Fernández,Midfield,36,Argentina,Chelsea FC,75.0,7,15,1941,30,2,1,0.32,0.7,178,74,Right,4.5,1,0,1,97.18,-22.18
+Ryan Gravenberch,Midfield,37,Netherlands,Liverpool FC,75.0,3,12,3131,36,3,1,0.09,0.34,179,86,Right,2.5,1,7,1,58.42,16.58
+Josko Gvardiol,Back,38,Croatia,Manchester City,75.0,3,1,2268,32,0,0,0.12,0.04,171,66,Right,1.4,1,31,1,64.86,10.14
+Omar Marmoush,Forward,39,Egypt,Manchester City,75.0,24,6,2515,28,3,0,0.86,0.21,173,62,Right,2.2,1,47,1,70.26,4.74
+Gabriel Magalhães,Back,40,Brazil,Arsenal FC,75.0,5,6,2848,32,0,0,0.16,0.19,172,88,Right,2.4,1,3,1,71.48,3.52
+Aurélien Tchouaméni,Midfield,41,France,Real Madrid,75.0,9,16,2015,42,11,0,0.4,0.71,187,83,Right,4.2,1,93,1,71.0,4.0
+Viktor Gyökeres,Forward,42,Sweden,Arsenal FC,75.0,22,7,2539,29,0,1,0.78,0.25,193,62,Right,3.8,1,69,1,93.34,-18.34
+Marcus Thuram,Forward,43,France,Inter Milan,75.0,30,4,2291,33,9,2,1.18,0.16,182,79,Right,4.0,2,18,1,84.63,-9.63
+Trent Alexander-Arnold,Back,44,England,Real Madrid,75.0,4,7,1835,28,5,1,0.2,0.34,195,74,Right,0.5,1,31,1,79.86,-4.86
+Nicolò Barella,Midfield,45,Italy,Inter Milan,75.0,11,11,3282,41,4,0,0.3,0.3,194,84,Right,2.4,1,8,1,66.42,8.58
+Harry Kane,Forward,32,England,Bayern Munich,75.0,27,11,1757,33,10,1,1.38,0.56,199,89,Right,2.7,1,11,1,89.57,-14.57
+Nico Williams,Winger,23,Spain,Athletic Bilbao,70.0,8,13,1996,25,3,2,0.36,0.59,182,73,Right,0.6,1,10,1,89.11,-19.11
+Bradley Barcola,Winger,22,France,Paris Saint-Germain,70.0,14,13,2395,44,10,2,0.53,0.49,181,66,Right,1.7,1,45,1,83.49,-13.49
+Benjamin Sesko,Forward,22,Slovenia,RB Leipzig,70.0,15,10,1659,37,2,1,0.81,0.54,178,76,Right,3.9,1,15,1,49.07,20.93
+Nuno Mendes,Back,23,Portugal,Paris Saint-Germain,70.0,2,2,2998,40,0,1,0.06,0.06,195,79,Left,1.1,1,0,1,75.73,-5.73
+Xavi Simons,Midfield,22,Netherlands,RB Leipzig,70.0,2,10,2351,37,5,1,0.08,0.38,188,68,Right,2.9,1,62,1,51.15,18.85
+Luis Díaz,Winger,28,Colombia,Bayern Munich,70.0,10,7,3187,38,1,0,0.28,0.2,199,81,Right,1.5,1,20,1,59.82,10.18
+Cody Gakpo,Winger,26,Netherlands,Liverpool FC,70.0,8,9,3431,27,7,1,0.21,0.24,198,61,Right,0.6,1,29,1,51.5,18.5
+Victor Osimhen,Forward,26,Nigeria,SSC Napoli,70.0,24,9,2189,30,9,1,0.99,0.37,167,83,Right,1.6,1,12,1,74.36,-4.36
+Rafael Leão,Winger,26,Portugal,AC Milan,70.0,17,13,3198,42,4,1,0.48,0.37,190,67,Right,4.9,1,33,1,77.84,-7.84
+Willian Pacho,Back,23,Ecuador,Paris Saint-Germain,65.0,3,6,1879,43,6,2,0.14,0.29,187,70,Right,4.1,1,3,1,49.97,15.03
+Anthony Gordon,Winger,24,England,Newcastle United,65.0,16,12,3068,29,9,2,0.47,0.35,179,72,Right,4.8,2,27,1,60.47,4.53
+Jules Koundé,Back,26,France,FC Barcelona,65.0,3,1,3452,39,11,0,0.08,0.03,168,76,Right,2.7,1,94,1,63.29,1.71
+Kai Havertz,Forward,26,Germany,Arsenal FC,65.0,15,9,2456,26,1,0,0.55,0.33,193,67,Right,1.0,1,58,1,59.89,5.11
+Rúben Dias,Back,28,Portugal,Manchester City,65.0,5,7,2190,34,7,2,0.21,0.29,186,80,Left,3.0,1,26,1,50.22,14.78
+Estêvão,Winger,18,Brazil,Chelsea FC,60.0,12,7,2950,42,1,2,0.37,0.21,189,77,Left,2.5,1,68,1,57.08,2.92
+Dean Huijsen,Back,20,Spain,Real Madrid,60.0,3,7,3136,37,3,2,0.09,0.2,177,89,Left,4.3,1,24,1,69.04,-9.04
+Gavi,Midfield,20,Spain,FC Barcelona,60.0,7,13,2791,29,0,1,0.23,0.42,182,77,Both,0.9,1,2,1,44.56,15.44
+Eduardo Camavinga,Midfield,22,France,Real Madrid,60.0,4,3,3358,25,4,1,0.11,0.08,197,90,Right,2.7,1,96,1,44.89,15.11
+Alejandro Balde,Back,21,Spain,FC Barcelona,60.0,2,4,3100,25,8,2,0.06,0.12,180,91,Right,1.2,1,67,1,54.77,5.23
+Oihan Sancet,Midfield,25,Spain,Athletic Bilbao,60.0,4,3,2940,42,0,1,0.12,0.09,166,70,Right,2.0,1,24,1,75.9,-15.9
+Matheus Cunha,Unknown,26,Brazil,Manchester United,60.0,4,1,2691,39,8,1,0.13,0.03,199,84,Right,3.8,1,19,1,66.07,-6.07
+Tijjani Reijnders,Midfield,27,Netherlands,Manchester City,60.0,8,17,3365,41,10,0,0.21,0.45,198,92,Left,2.6,1,33,1,66.43,-6.43
+Martín Zubimendi,Midfield,26,Spain,Arsenal FC,60.0,8,13,2566,35,7,2,0.28,0.46,194,67,Right,2.2,1,25,1,55.03,4.97
+Ademola Lookman,Unknown,27,Nigeria,Atalanta BC,60.0,8,6,3079,41,5,2,0.23,0.18,177,70,Left,2.3,1,4,1,63.37,-3.37
+Sandro Tonali,Midfield,25,Italy,Newcastle United,60.0,11,12,1784,37,6,1,0.55,0.61,177,81,Right,2.6,1,98,1,42.36,17.64
+Ibrahima Konaté,Back,26,France,Liverpool FC,60.0,3,4,1896,25,2,2,0.14,0.19,182,83,Left,4.0,1,60,1,64.9,-4.9
+Dani Olmo,Midfield,27,Spain,FC Barcelona,60.0,4,17,1511,26,0,0,0.24,1.01,196,76,Right,4.5,1,91,1,74.88,-14.88
+Murillo,Back,23,Brazil,Nottingham Forest,55.0,0,3,3130,33,4,0,0.0,0.09,196,71,Right,4.8,1,92,1,58.71,-3.71
+Leny Yoro,Back,19,France,Manchester United,55.0,4,7,2825,27,11,0,0.13,0.22,199,91,Right,4.0,1,8,1,67.33,-12.33
+Ethan Nwaneri,Winger,18,England,Arsenal FC,55.0,11,9,3421,25,11,2,0.29,0.24,193,74,Right,1.9,1,49,1,62.39,-7.39
+Warren Zaïre-Emery,Midfield,19,France,Paris Saint-Germain,55.0,8,9,2776,40,1,2,0.26,0.29,193,75,Right,3.6,1,5,1,42.48,12.52
+Aleksandar Pavlovic,Midfield,21,Germany,Bayern Munich,55.0,14,17,1998,30,4,2,0.63,0.77,180,81,Right,2.5,1,82,1,68.28,-13.28
+Pablo Barrios,Midfield,22,Spain,Atlético de Madrid,55.0,12,15,2253,41,7,2,0.48,0.6,174,87,Left,1.6,1,59,1,40.69,14.31
+Gabriel Martinelli,Winger,24,Brazil,Arsenal FC,55.0,11,11,1534,29,10,2,0.65,0.65,194,79,Right,4.3,1,43,1,56.12,-1.12
+Levi Colwill,Back,22,England,Chelsea FC,55.0,2,2,2226,29,8,0,0.08,0.08,189,92,Right,0.7,1,10,1,43.19,11.81
+Álex Baena,Winger,24,Spain,Atlético de Madrid,55.0,13,6,2348,30,1,1,0.5,0.23,184,69,Right,4.6,1,65,1,38.89,16.11
+Morgan Rogers,Midfield,23,England,Aston Villa,55.0,11,15,1589,27,11,0,0.62,0.85,169,91,Left,2.6,2,46,0,52.43,2.57
+Eberechi Eze,Midfield,27,England,Crystal Palace,55.0,10,7,2275,29,2,2,0.4,0.28,165,92,Right,3.4,1,72,1,48.24,6.76
+Jurrien Timber,Back,24,Netherlands,Arsenal FC,55.0,5,3,2104,29,2,0,0.21,0.13,194,61,Right,3.5,1,84,1,54.54,0.46
+Bryan Mbeumo,Winger,25,Cameroon,Manchester United,55.0,19,8,3445,34,0,2,0.5,0.21,167,92,Right,4.5,1,87,1,57.55,-2.55
+Samu Aghehowa,Forward,21,Spain,FC Porto,50.0,25,9,2469,34,7,2,0.91,0.33,178,92,Right,3.4,1,97,1,36.31,13.69
+Kenan Yıldız,Winger,20,Türkiye,Juventus FC,50.0,19,13,3125,43,5,0,0.55,0.37,194,72,Right,3.3,2,85,0,38.69,11.31
+Kobbie Mainoo,Midfield,20,England,Manchester United,50.0,8,16,2521,41,11,2,0.29,0.57,168,89,Right,0.8,1,2,1,51.76,-1.76
+Nicolas Jackson,Forward,24,Senegal,Chelsea FC,50.0,15,3,1917,38,7,1,0.7,0.14,182,92,Right,2.8,1,75,1,45.3,4.7
+Savinho,Winger,21,Brazil,Manchester City,50.0,16,13,1614,33,10,2,0.89,0.72,189,72,Left,1.2,1,91,1,56.88,-6.88
+Jamie Gittens,Winger,20,England,Chelsea FC,50.0,11,13,2116,38,8,1,0.47,0.55,165,85,Right,3.8,1,29,1,54.57,-4.57
+Jarrad Branthwaite,Back,23,England,Everton FC,50.0,2,6,3426,25,4,1,0.05,0.16,179,81,Right,2.8,1,89,1,60.37,-10.37
+Piero Hincapié,Back,23,Ecuador,Bayer 04 Leverkusen,50.0,5,7,2719,43,11,2,0.17,0.23,173,61,Right,3.6,2,20,0,55.77,-5.77
+Fermín López,Midfield,22,Spain,FC Barcelona,50.0,12,11,2325,37,2,0,0.46,0.43,179,85,Both,0.7,1,27,1,47.9,2.1
+João Pedro,Forward,23,Brazil,Chelsea FC,50.0,19,3,3024,37,4,1,0.57,0.09,188,74,Right,0.9,1,89,1,55.19,-5.19
+Éderson,Midfield,26,Brazil,Atalanta BC,50.0,4,12,3149,28,4,0,0.11,0.34,168,93,Left,3.7,2,61,0,43.26,6.74
+Micky van de Ven,Back,24,Netherlands,Tottenham Hotspur,50.0,3,7,3016,25,4,1,0.09,0.21,176,70,Right,0.8,1,32,1,44.19,5.81
+Bremer,Back,28,Brazil,Juventus FC,50.0,2,5,2598,41,2,2,0.07,0.17,170,62,Right,0.8,2,84,0,58.67,-8.67
+Pedro Neto,Winger,25,Portugal,Chelsea FC,50.0,15,13,1912,32,10,2,0.71,0.61,188,65,Right,0.6,1,34,1,48.39,1.61
+Jérémy Doku,Winger,23,Belgium,Manchester City,50.0,11,5,2899,26,9,1,0.34,0.16,175,68,Both,4.8,1,51,1,58.95,-8.95
+Amadou Onana,Midfield,23,Belgium,Aston Villa,50.0,2,12,2943,32,3,2,0.06,0.37,177,65,Right,3.8,1,33,1,59.67,-9.67
+Jeremie Frimpong,Back,24,Netherlands,Liverpool FC,50.0,3,3,2228,31,8,1,0.12,0.12,198,68,Left,2.1,1,40,1,60.73,-10.73
+Morten Hjulmand,Midfield,26,Denmark,Sporting CP,50.0,8,4,2800,26,9,2,0.26,0.13,189,90,Left,1.8,1,50,1,62.5,-12.5
+Dejan Kulusevski,Midfield,25,Sweden,Tottenham Hotspur,50.0,4,3,2520,27,8,0,0.14,0.11,171,91,Right,2.1,1,46,1,47.93,2.07
+Morgan Gibbs-White,Midfield,25,England,Nottingham Forest,50.0,6,3,2260,42,1,2,0.24,0.12,168,71,Right,4.0,1,81,1,44.57,5.43
+Alphonso Davies,Back,24,Canada,Bayern Munich,50.0,0,2,2175,36,7,0,0.0,0.08,172,67,Right,3.5,1,57,1,52.47,-2.47
+Alessandro Buongiorno,Back,26,Italy,SSC Napoli,50.0,0,1,2917,25,7,2,0.0,0.03,184,67,Right,1.3,1,74,1,46.14,3.86
+Loïs Openda,Forward,25,Belgium,RB Leipzig,50.0,16,8,3392,36,6,0,0.42,0.21,193,87,Left,1.3,1,56,1,53.03,-3.03
+Moise Kean,Forward,25,Italy,ACF Fiorentina,50.0,19,3,1956,29,7,2,0.87,0.14,174,79,Left,0.9,1,22,1,56.17,-6.17
+Cristian Romero,Back,27,Argentina,Tottenham Hotspur,50.0,0,2,2419,41,2,0,0.0,0.07,198,66,Right,3.5,1,47,1,55.65,-5.65
+Dayot Upamecano,Back,26,France,Bayern Munich,50.0,5,1,1691,40,5,1,0.27,0.05,190,70,Right,3.9,1,21,1,46.24,3.76
+Scott McTominay,Midfield,28,Scotland,SSC Napoli,50.0,6,14,2238,39,0,1,0.24,0.56,167,79,Left,1.7,1,16,1,40.01,9.99
+Christian Pulisic,Winger,26,United States,AC Milan,50.0,17,10,3212,39,6,0,0.48,0.28,170,75,Right,0.6,1,68,1,47.92,2.08
+Marcus Rashford,Winger,27,England,FC Barcelona,50.0,14,8,2622,29,0,2,0.48,0.27,169,63,Left,0.9,1,10,1,39.28,10.72
+Bruno Fernandes,Midfield,30,Portugal,Manchester United,50.0,8,13,3071,38,8,0,0.23,0.38,169,65,Right,4.9,1,93,1,61.7,-11.7
+Federico Dimarco,Back,27,Italy,Inter Milan,50.0,2,0,2477,26,0,2,0.07,0.0,187,81,Right,1.8,1,14,1,45.38,4.62
+Mohamed Salah,Winger,33,Egypt,Liverpool FC,50.0,13,12,2508,35,0,1,0.47,0.43,173,85,Right,4.0,1,90,1,39.63,10.37
+Geovany Quenda,Winger,18,Portugal,Sporting CP,45.0,12,8,1595,43,6,2,0.68,0.45,199,62,Right,3.3,1,34,1,32.19,12.81
+Ousmane Diomande,Back,21,Cote d'Ivoire,Sporting CP,45.0,1,5,3187,31,1,1,0.03,0.14,184,73,Right,2.2,1,32,1,48.94,-3.94
+Myles Lewis-Skelly,Back,18,England,Arsenal FC,45.0,5,2,2162,30,4,2,0.21,0.08,199,70,Right,1.4,1,83,1,48.7,-3.7
+Arda Güler,Midfield,20,Türkiye,Real Madrid,45.0,2,11,2713,26,7,2,0.07,0.36,182,77,Right,1.0,1,15,1,40.7,4.3
+Alejandro Garnacho,Winger,21,Argentina,Manchester United,45.0,19,10,3259,30,7,2,0.52,0.28,181,71,Left,3.3,2,33,1,33.44,11.56
+Maghnes Akliouche,Winger,23,France,AS Monaco,45.0,10,8,1536,42,2,0,0.59,0.47,188,82,Left,4.0,1,65,1,42.56,2.44
+Adam Wharton,Midfield,21,England,Crystal Palace,45.0,13,13,3303,26,6,0,0.35,0.35,167,71,Right,3.4,1,98,1,39.9,5.1
+Milos Kerkez,Back,21,Hungary,Liverpool FC,45.0,3,2,2892,42,2,1,0.09,0.06,196,72,Right,2.9,1,39,1,49.78,-4.78
+Rayan Cherki,Winger,21,France,Manchester City,45.0,17,7,3218,39,5,1,0.48,0.2,199,84,Right,0.7,1,27,1,47.86,-2.86
+Mateo Retegui,Forward,26,Italy,Al-Qadsiah FC,45.0,33,6,3048,43,5,0,0.97,0.18,177,78,Right,4.9,1,46,1,41.34,3.66
+Gonçalo Inácio,Back,23,Portugal,Sporting CP,45.0,3,0,1778,26,2,1,0.15,0.0,189,67,Right,4.1,1,38,1,37.38,7.62
+Darwin Núñez,Forward,26,Uruguay,Liverpool FC,45.0,15,10,1716,44,6,0,0.79,0.52,173,88,Right,1.8,1,69,1,58.18,-13.18
+Mohammed Kudus,Winger,24,Ghana,Tottenham Hotspur,45.0,14,6,2366,30,2,2,0.53,0.23,168,91,Right,4.9,1,72,1,43.76,1.24
+Amad Diallo,Winger,23,Cote d'Ivoire,Manchester United,45.0,15,5,2372,25,7,1,0.57,0.19,178,77,Right,3.2,2,19,1,50.08,-5.08
+Jonathan David,Forward,25,Canada,Juventus FC,45.0,25,11,3321,39,9,1,0.68,0.3,198,65,Right,3.1,1,0,1,35.29,9.71
+Karim Adeyemi,Winger,23,Germany,Borussia Dortmund,45.0,16,6,2796,34,3,0,0.52,0.19,175,77,Right,3.9,1,71,1,44.61,0.39
+Manuel Ugarte,Midfield,24,Uruguay,Manchester United,45.0,8,17,3404,43,0,1,0.21,0.45,167,78,Both,4.2,1,86,1,32.24,12.76
+Angelo Stiller,Midfield,24,Germany,VfB Stuttgart,45.0,11,5,1561,41,3,1,0.63,0.29,192,81,Right,3.5,1,62,1,45.15,-0.15
+Curtis Jones,Midfield,24,England,Liverpool FC,45.0,8,14,2095,29,6,2,0.34,0.6,193,91,Right,1.1,1,66,1,57.53,-12.53
+Marc Guéhi,Back,25,England,Crystal Palace,45.0,1,7,3403,28,10,1,0.03,0.19,173,62,Right,2.0,1,3,1,41.87,3.13
+Ben White,Back,27,England,Arsenal FC,45.0,0,3,2228,34,3,2,0.0,0.12,167,87,Right,4.7,1,57,1,32.55,12.45
+Frenkie de Jong,Midfield,28,Netherlands,FC Barcelona,45.0,13,3,2865,41,5,0,0.41,0.09,189,69,Left,1.5,1,24,1,32.34,12.66
+Serhou Guirassy,Forward,29,Guinea,Borussia Dortmund,45.0,16,3,1896,34,8,1,0.76,0.14,198,94,Right,2.2,1,46,1,41.98,3.02
+Joshua Kimmich,Midfield,30,Germany,Bayern Munich,45.0,13,7,2198,41,0,2,0.53,0.29,176,88,Both,2.4,1,37,1,35.82,9.18
+Ilya Zabarnyi,Back,22,Ukraine,AFC Bournemouth,42.0,4,7,2542,44,4,0,0.14,0.25,173,74,Right,2.5,1,14,1,29.99,12.01
+Anthony Elanga,Winger,23,Sweden,Newcastle United,42.0,18,11,1676,29,10,1,0.97,0.59,179,92,Right,3.3,1,62,1,48.46,-6.46
+Sven Botman,Back,25,Netherlands,Newcastle United,42.0,0,0,3135,26,6,0,0.0,0.0,189,66,Left,4.7,1,20,1,40.95,1.05
+James Maddison,Midfield,28,England,Tottenham Hotspur,42.0,4,5,1895,30,0,1,0.19,0.24,169,71,Right,1.6,2,98,1,36.69,5.31
+Carlos Baleba,Midfield,21,Cameroon,Brighton & Hove Albion,40.0,4,6,1944,26,3,0,0.19,0.28,175,89,Right,1.0,1,56,1,49.6,-9.6
+Rodrigo Mora,Midfield,18,Portugal,FC Porto,40.0,9,8,2756,37,5,0,0.29,0.26,198,80,Right,1.4,1,52,1,30.79,9.21
+Raúl Asencio,Back,22,Spain,Real Madrid,40.0,0,7,3438,35,1,2,0.0,0.18,188,90,Right,4.5,1,45,1,50.94,-10.94
+Hugo Larsson,Midfield,21,Sweden,Eintracht Frankfurt,40.0,5,13,1575,35,9,0,0.29,0.74,179,83,Left,3.4,1,13,1,35.54,4.46
+João Gomes,Midfield,24,Brazil,Wolverhampton Wanderers,40.0,2,10,1764,40,4,1,0.1,0.51,172,79,Right,1.8,1,99,1,49.32,-9.32
+Rico Lewis,Back,20,England,Manchester City,40.0,3,5,1954,35,10,1,0.14,0.23,169,63,Right,4.2,1,75,1,42.47,-2.47
+Victor Boniface,Forward,24,Nigeria,Bayer 04 Leverkusen,40.0,22,6,3319,43,9,2,0.6,0.16,190,87,Right,4.4,2,16,0,47.84,-7.84
+Roméo Lavia,Midfield,21,Belgium,Chelsea FC,40.0,4,16,2217,39,0,1,0.16,0.65,182,79,Right,4.3,1,38,1,51.62,-11.62
+Manu Koné,Midfield,24,France,AS Roma,40.0,10,5,2234,40,5,1,0.4,0.2,170,83,Right,4.6,1,8,1,34.92,5.08
+Castello Lukeba,Back,22,France,RB Leipzig,40.0,0,4,2907,35,5,1,0.0,0.12,177,91,Right,1.6,1,98,1,51.07,-11.07
+Liam Delap,Forward,22,England,Chelsea FC,40.0,32,4,3087,40,3,0,0.93,0.12,192,93,Right,3.9,1,76,1,37.35,2.65
+Antoine Semenyo,Winger,25,Ghana,AFC Bournemouth,40.0,9,10,2350,32,7,0,0.34,0.38,169,61,Left,2.6,2,78,1,37.25,2.75
+Destiny Udogie,Back,22,Italy,Tottenham Hotspur,40.0,2,7,3029,28,3,1,0.06,0.21,177,74,Right,4.3,1,81,1,36.17,3.83
+Gonçalo Ramos,Forward,24,Portugal,Paris Saint-Germain,40.0,23,6,2890,32,7,2,0.72,0.19,181,93,Right,3.8,1,96,1,40.99,-0.99
+Mason Greenwood,Winger,23,England,Olympique Marseille,40.0,8,8,1643,28,7,0,0.44,0.44,196,65,Left,4.0,2,5,1,31.7,8.3
+Dani Vivian,Back,26,Spain,Athletic Bilbao,40.0,0,5,2384,27,4,2,0.0,0.19,193,71,Right,3.5,1,90,1,41.29,-1.29
+Kaoru Mitoma,Winger,28,Japan,Brighton & Hove Albion,40.0,12,8,2592,27,3,1,0.42,0.28,167,62,Right,1.3,1,22,1,41.0,-1.0
+Noni Madueke,Winger,23,England,Arsenal FC,40.0,15,12,2622,42,11,1,0.51,0.41,198,77,Right,3.0,1,58,1,46.29,-6.29
+Tino Livramento,Back,22,England,Newcastle United,40.0,2,0,1895,43,1,0,0.09,0.0,191,80,Right,4.9,1,90,1,48.01,-8.01
+Min-jae Kim,Back,28,"Korea, South",Bayern Munich,40.0,0,7,2548,43,10,1,0.0,0.25,177,74,Right,4.7,1,97,1,38.57,1.43
+Conor Gallagher,Midfield,25,England,Atlético de Madrid,40.0,13,13,2447,29,2,0,0.48,0.48,197,92,Both,0.7,1,45,1,35.26,4.74
+Lisandro Martínez,Back,27,Argentina,Manchester United,40.0,2,5,2390,42,2,1,0.08,0.19,170,94,Right,1.2,2,37,0,34.22,5.78
+Brennan Johnson,Winger,24,Wales,Tottenham Hotspur,40.0,14,10,2992,34,3,1,0.42,0.3,188,85,Right,1.1,1,13,1,32.67,7.33
+Nico González,Midfield,23,Spain,Manchester City,40.0,7,8,3007,30,3,0,0.21,0.24,183,67,Left,3.8,1,99,1,29.38,10.62
+Khéphren Thuram,Midfield,24,France,Juventus FC,40.0,14,5,3088,25,9,0,0.41,0.15,180,89,Right,4.2,1,71,1,36.22,3.78
+Exequiel Palacios,Midfield,26,Argentina,Bayer 04 Leverkusen,40.0,7,10,2674,29,10,0,0.24,0.34,192,82,Right,1.5,1,61,1,34.49,5.51
+Ferran Torres,Forward,25,Spain,FC Barcelona,40.0,16,7,2667,33,10,1,0.54,0.24,197,73,Right,2.8,1,34,1,51.19,-11.19
+Boubacar Kamara,Midfield,25,France,Aston Villa,40.0,2,14,2068,36,4,1,0.09,0.61,177,73,Both,4.3,1,18,1,41.39,-1.39
+Nico Schlotterbeck,Back,25,Germany,Borussia Dortmund,40.0,0,4,2562,38,3,2,0.0,0.14,189,61,Right,3.8,1,29,1,36.33,3.67
+Diogo Costa,Goalkeeper,25,Portugal,FC Porto,40.0,0,1,1608,26,10,0,0.0,0.06,191,64,Right,2.9,2,77,1,41.93,-1.93
+Robin Le Normand,Back,28,Spain,Atlético de Madrid,40.0,4,7,3216,41,9,1,0.11,0.2,171,73,Right,3.2,1,83,1,31.34,8.66
+Fabián Ruiz,Midfield,29,Spain,Paris Saint-Germain,40.0,4,6,2565,38,7,1,0.14,0.21,169,84,Right,2.8,1,24,1,38.66,1.34
+Ollie Watkins,Forward,29,England,Aston Villa,40.0,17,3,2709,37,5,0,0.56,0.1,195,79,Right,1.8,1,39,1,43.03,-3.03
+Gianluigi Donnarumma,Goalkeeper,26,Italy,Paris Saint-Germain,40.0,0,1,2434,33,5,2,0.0,0.04,187,61,Right,3.0,1,87,1,39.73,0.27
+Jarrod Bowen,Winger,28,England,West Ham United,40.0,8,9,1897,39,7,0,0.38,0.43,174,65,Left,3.6,1,13,1,37.64,2.36
+Brahim Díaz,Winger,25,Morocco,Real Madrid,40.0,13,7,2746,39,6,2,0.43,0.23,196,76,Right,4.4,1,25,1,51.85,-11.85
+David Raya,Goalkeeper,29,Spain,Arsenal FC,40.0,0,1,2133,35,9,1,0.0,0.04,194,84,Right,3.4,1,86,1,49.13,-9.13
+Dominic Solanke,Forward,27,England,Tottenham Hotspur,40.0,23,7,2656,40,10,2,0.78,0.24,195,87,Left,3.9,1,21,1,42.96,-2.96
+Gregor Kobel,Goalkeeper,27,Switzerland,Borussia Dortmund,40.0,0,1,2686,41,11,1,0.0,0.03,182,61,Left,1.2,1,47,1,41.67,-1.67
+Archie Gray,Midfield,19,England,Tottenham Hotspur,38.0,14,3,2738,28,9,0,0.46,0.1,166,94,Right,2.6,1,82,1,40.75,-2.75
+Lucas Bergvall,Midfield,19,Sweden,Tottenham Hotspur,38.0,6,17,2232,25,7,0,0.24,0.69,178,64,Right,0.5,2,50,0,31.19,6.81
+Pedro Porro,Back,25,Spain,Tottenham Hotspur,38.0,2,3,1734,32,1,0,0.1,0.16,177,60,Right,1.6,1,2,1,35.61,2.39
+Matthijs de Ligt,Back,25,Netherlands,Manchester United,38.0,0,3,3366,41,8,2,0.0,0.08,193,71,Both,3.8,1,41,1,27.5,10.5
+Youri Tielemans,Midfield,28,Belgium,Aston Villa,38.0,14,7,2157,27,0,1,0.58,0.29,176,82,Left,5.0,1,18,1,37.44,0.56
+Bernardo Silva,Midfield,30,Portugal,Manchester City,38.0,8,3,2250,44,7,0,0.32,0.12,166,90,Right,0.9,1,72,1,38.98,-0.98
+Endrick,Forward,19,Brazil,Real Madrid,35.0,17,4,2087,39,11,0,0.73,0.17,196,70,Left,2.3,1,27,1,29.28,5.72
+Nico Paz,Midfield,20,Argentina,Como 1907,35.0,10,12,2532,39,10,1,0.36,0.43,177,69,Right,4.1,2,83,0,44.74,-9.74
+Jorrel Hato,Back,19,Netherlands,Ajax Amsterdam,35.0,5,1,2597,38,11,0,0.17,0.03,191,62,Right,1.4,1,44,1,43.6,-8.6
+Santiago Castro,Forward,20,Argentina,Bologna FC 1909,35.0,17,10,2453,38,11,1,0.62,0.37,181,73,Right,3.0,1,70,1,39.67,-4.67
+Álvaro Carreras,Back,22,Spain,Real Madrid,35.0,5,7,1991,26,3,1,0.23,0.32,195,75,Left,3.8,1,77,1,35.7,-0.7
+Mathys Tel,Forward,20,France,Tottenham Hotspur,35.0,32,8,2412,37,3,1,1.19,0.3,198,69,Right,3.3,1,62,1,42.77,-7.77
+Abdukodir Khusanov,Back,21,Uzbekistan,Manchester City,35.0,1,6,2776,38,4,1,0.03,0.19,188,88,Left,1.3,1,72,1,27.24,7.76
+Andrey Santos,Midfield,21,Brazil,Chelsea FC,35.0,12,12,2753,43,7,1,0.39,0.39,199,69,Left,2.1,1,18,1,41.1,-6.1
+Giuliano Simeone,Winger,22,Argentina,Atlético de Madrid,35.0,9,14,3042,31,4,2,0.27,0.41,170,71,Left,4.0,1,46,1,27.12,7.88
+Evanilson,Forward,25,Brazil,AFC Bournemouth,35.0,31,10,2697,27,7,0,1.03,0.33,183,89,Right,3.0,1,13,1,41.18,-6.18
+Igor Paixão,Winger,25,Brazil,Feyenoord Rotterdam,35.0,8,13,3176,39,9,2,0.23,0.37,194,60,Right,0.5,1,37,1,30.29,4.71
+Jhon Durán,Forward,21,Colombia,Fenerbahce,35.0,25,8,2691,38,0,0,0.84,0.27,171,64,Right,3.9,1,52,1,42.92,-7.92
+Malo Gusto,Back,22,France,Chelsea FC,35.0,4,1,1669,35,11,2,0.22,0.05,174,79,Right,0.7,1,60,1,44.32,-9.32
+Rasmus Højlund,Forward,22,Denmark,Manchester United,35.0,17,4,2916,39,9,1,0.52,0.12,196,67,Right,3.9,1,35,1,27.62,7.38
+Antony,Winger,25,Brazil,Manchester United,35.0,16,12,2445,37,8,0,0.59,0.44,198,71,Left,1.4,2,39,0,34.22,0.78
+Matheus Nunes,Midfield,26,Portugal,Manchester City,35.0,14,14,2294,42,5,0,0.55,0.55,192,60,Right,4.8,1,80,1,45.1,-10.1
+Rayan Aït-Nouri,Back,24,Algeria,Manchester City,35.0,1,6,2133,30,2,2,0.04,0.25,179,79,Right,2.2,1,29,1,34.65,0.35
+Giorgio Scalvini,Back,21,Italy,Atalanta BC,35.0,0,3,2717,27,7,2,0.0,0.1,194,87,Right,2.0,2,8,0,42.63,-7.63
+Enzo Millot,Midfield,23,France,VfB Stuttgart,35.0,14,6,3040,43,8,0,0.41,0.18,193,71,Right,1.2,1,63,1,36.86,-1.86
+Edmond Tapsoba,Back,26,Burkina Faso,Bayer 04 Leverkusen,35.0,0,7,1528,39,5,2,0.0,0.41,186,87,Right,1.9,1,32,1,32.38,2.62
+Riccardo Calafiori,Back,23,Italy,Arsenal FC,35.0,5,7,2688,29,10,2,0.17,0.23,168,74,Right,4.4,1,51,1,30.5,4.5
+Ronald Araujo,Back,26,Uruguay,FC Barcelona,35.0,5,3,2945,34,6,2,0.15,0.09,184,65,Left,5.0,1,88,1,28.77,6.23
+Andrea Cambiaso,Back,25,Italy,Juventus FC,35.0,2,6,1838,31,0,1,0.1,0.29,196,79,Right,2.2,1,13,1,40.5,-5.5
+Yann Bisseck,Back,24,Germany,Inter Milan,35.0,3,1,3171,41,4,1,0.09,0.03,168,73,Both,2.5,1,74,1,32.62,2.38
+Charles De Ketelaere,Midfield,24,Belgium,Atalanta BC,35.0,3,9,3019,31,4,2,0.09,0.27,191,61,Left,3.7,1,52,1,35.24,-0.24
+Nikola Milenković,Back,27,Serbia,Nottingham Forest,35.0,5,2,2888,36,9,2,0.16,0.06,181,68,Right,4.5,1,98,1,34.84,0.16
+Ezri Konsa,Back,27,England,Aston Villa,35.0,0,1,3356,41,3,1,0.0,0.03,176,79,Left,3.2,1,58,1,36.62,-1.62
+Francisco Trincão,Winger,25,Portugal,Sporting CP,35.0,13,14,2865,37,5,1,0.41,0.44,186,85,Right,2.3,2,77,0,42.68,-7.68
+Harvey Barnes,Winger,27,England,Newcastle United,35.0,17,10,1999,44,6,0,0.77,0.45,181,88,Left,2.4,1,93,1,45.1,-10.1
+Davide Frattesi,Midfield,25,Italy,Inter Milan,35.0,2,6,3180,28,8,0,0.06,0.17,174,60,Right,3.6,1,40,1,33.06,1.94
+Dan Ndoye,Winger,24,Switzerland,Bologna FC 1909,35.0,17,10,2010,34,0,1,0.76,0.45,165,94,Left,0.5,1,67,1,41.88,-6.88
+Teun Koopmeiners,Midfield,27,Netherlands,Juventus FC,35.0,7,13,2850,27,5,2,0.22,0.41,186,65,Left,3.3,1,67,1,40.56,-5.56
+Dušan Vlahović,Forward,25,Serbia,Juventus FC,35.0,19,3,1716,33,6,2,1.0,0.16,190,64,Left,2.1,1,91,1,36.54,-1.54
+Antonee Robinson,Back,27,United States,Fulham FC,35.0,4,3,2824,37,2,2,0.13,0.1,182,92,Left,4.1,1,7,1,44.58,-9.58
+Christopher Nkunku,Forward,27,France,Chelsea FC,35.0,26,7,2655,42,7,2,0.88,0.24,178,73,Right,0.9,1,1,1,28.71,6.29
+Theo Hernández,Back,27,France,Al-Hilal SFC,35.0,3,5,3327,39,4,0,0.08,0.14,193,71,Right,3.1,1,85,1,26.79,8.21
+Mikel Merino,Midfield,29,Spain,Arsenal FC,35.0,14,6,2593,28,8,1,0.49,0.21,176,79,Right,2.7,1,40,1,42.43,-7.43
+Jonathan Burkardt,Forward,25,Germany,Eintracht Frankfurt,35.0,29,5,2775,39,4,2,0.94,0.16,199,83,Right,3.4,1,54,1,33.72,1.28
+Joelinton,Midfield,28,Brazil,Newcastle United,35.0,8,10,2938,26,8,0,0.25,0.31,176,93,Right,0.8,1,15,1,42.29,-7.29
+Justin Kluivert,Midfield,26,Netherlands,AFC Bournemouth,35.0,5,15,3310,39,9,2,0.14,0.41,171,84,Right,3.1,1,92,1,43.25,-8.25
+Vangelis Pavlidis,Forward,26,Greece,SL Benfica,35.0,32,5,1944,32,3,1,1.48,0.23,193,88,Both,3.0,2,61,1,25.81,9.19
+Denzel Dumfries,Back,29,Netherlands,Inter Milan,35.0,0,7,2375,32,8,0,0.0,0.27,175,90,Right,3.0,2,47,1,43.05,-8.05
+Marc Cucurella,Back,27,Spain,Chelsea FC,35.0,2,3,2705,41,4,1,0.07,0.1,197,82,Left,3.2,1,29,1,33.91,1.09
+Marquinhos,Back,31,Brazil,Paris Saint-Germain,35.0,1,6,1666,36,9,1,0.05,0.32,170,79,Right,3.5,1,11,1,35.22,-0.22
+Alan Varela,Midfield,24,Argentina,FC Porto,32.0,11,7,1590,43,8,0,0.62,0.4,179,82,Left,4.1,2,34,1,34.43,-2.43
+Mohamed Amoura,Forward,25,Algeria,VfL Wolfsburg,32.0,23,7,2213,34,2,0,0.94,0.28,196,75,Left,1.7,1,10,1,40.19,-8.19
+Lewis Hall,Back,20,England,Newcastle United,32.0,0,1,3381,33,3,0,0.0,0.03,175,67,Right,4.2,1,63,1,22.77,9.23
+António Silva,Back,21,Portugal,SL Benfica,32.0,1,0,3054,29,8,0,0.03,0.0,187,80,Right,2.7,2,49,1,31.56,0.44
+Georgiy Sudakov,Midfield,22,Ukraine,Shakhtar Donetsk,32.0,3,16,1538,30,9,0,0.18,0.94,190,60,Left,0.8,1,84,1,35.6,-3.6
+Ardon Jashari,Midfield,23,Switzerland,Club Brugge KV,32.0,7,11,2649,44,10,0,0.24,0.37,198,67,Right,0.8,1,20,1,36.28,-4.28
+Jan Paul van Hecke,Back,25,Netherlands,Brighton & Hove Albion,32.0,4,4,2974,26,5,0,0.12,0.12,198,88,Right,2.0,1,68,1,35.7,-3.7
+Pape Matar Sarr,Midfield,22,Senegal,Tottenham Hotspur,32.0,2,15,1672,37,1,2,0.11,0.81,193,91,Right,4.0,1,47,1,24.98,7.02
+Elliot Anderson,Midfield,22,England,Nottingham Forest,32.0,8,17,2152,30,6,1,0.33,0.71,168,64,Right,3.7,2,19,0,28.15,3.85
+Georginio Rutter,Forward,23,France,Brighton & Hove Albion,32.0,19,8,2253,29,1,0,0.76,0.32,181,81,Right,4.0,1,66,1,29.29,2.71
+Tomás Araújo,Back,23,Portugal,SL Benfica,32.0,4,6,2743,25,10,2,0.13,0.2,199,93,Right,2.8,1,43,1,37.85,-5.85
+Jacob Ramsey,Midfield,24,England,Aston Villa,32.0,4,14,3161,30,1,2,0.11,0.4,177,60,Right,2.5,1,32,1,27.75,4.25
+Josip Stanisic,Back,25,Croatia,Bayern Munich,32.0,1,7,2581,30,10,2,0.03,0.24,179,85,Right,1.2,1,72,1,26.45,5.55
+Malik Tillman,Midfield,23,United States,Bayer 04 Leverkusen,32.0,4,7,3183,40,0,1,0.11,0.2,193,69,Both,2.0,1,60,1,40.78,-8.78
+Mattéo Guendouzi,Midfield,26,France,SS Lazio,32.0,7,11,1975,28,10,0,0.32,0.5,193,89,Right,2.5,2,8,1,22.57,9.43
